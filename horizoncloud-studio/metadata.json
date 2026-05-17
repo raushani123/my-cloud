@@ -1,0 +1,8 @@
+{
+  "name": "HorizonCloud Studio",
+  "description": "Interactive Cloud Computing Infrastructure Simulator and Architect Canvas with real-time autoscale traffic stress-testing, custom shell terminal integrations, cost calculator, and Gemini-powered architecture auditing and IaC gen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
